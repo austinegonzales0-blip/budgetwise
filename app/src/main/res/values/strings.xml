@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BudgetWise</string>
+    <string name="tagline">Track smarter. Save better. Live better.</string>
+    <string name="splash_tagline">Manage Money. Build Your Future.</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_history">History</string>
+    <string name="nav_budgets">Budgets</string>
+    <string name="nav_analytics">Analytics</string>
+    <string name="nav_goals">Goals</string>
+
+    <!-- Auth -->
+    <string name="tab_sign_in">Sign In</string>
+    <string name="tab_register">Register</string>
+    <string name="welcome_sign_in">Welcome back</string>
+    <string name="welcome_register">Create your account</string>
+    <string name="label_full_name">Full Name</string>
+    <string name="label_email_address">Email Address</string>
+    <string name="label_password">Password</string>
+    <string name="label_confirm_password">Confirm Password</string>
+    <string name="hint_username">Enter your full name</string>
+    <string name="hint_email">you@example.com</string>
+    <string name="hint_password">Enter your password</string>
+    <string name="hint_confirm_password">Re-enter your password</string>
+    <string name="btn_login">Sign In</string>
+    <string name="btn_register">Create Account</string>
+    <string name="btn_forgot_password">Forgot Password?</string>
+    <string name="btn_continue_guest">Continue as Guest</string>
+    <string name="auth_subtitle">Track smarter. Save better. Live better.</string>
+    <string name="prompt_have_account">Already have an account? </string>
+    <string name="prompt_no_account">Don\'t have an account? </string>
+    <string name="guest_note">Guest transactions are saved locally on this device. Create an account anytime to protect your profile.</string>
+    <string name="guest_banner_title">Using Guest Mode</string>
+    <string name="guest_banner_body">Your data is saved locally on this device only. Create an account to secure your profile and keep your records.</string>
+    <string name="btn_create_account_now">Create Account</string>
+    <string name="privacy_indicator">Encrypted local credentials • Offline-ready storage</string>
+
+    <!-- Dashboard -->
+    <string name="available_balance">Available Balance</string>
+    <string name="monthly_income">Monthly Income</string>
+    <string name="monthly_expenses">Monthly Expenses</string>
+    <string name="remaining_budget">Remaining Budget</string>
+    <string name="daily_spending_limit">Daily Spending Limit</string>
+    <string name="action_add_income">Add Income</string>
+    <string name="action_add_expense">Add Expense</string>
+    <string name="action_transfer_money">Transfer</string>
+    <string name="action_view_reports">Reports</string>
+    <string name="action_recurring">Recurring</string>
+    <string name="financial_overview">Financial Overview</string>
+    <string name="financial_health_score">Financial Health Score</string>
+    <string name="no_spend_challenge">No-Spend Challenge</string>
+    <string name="upcoming_recurring">Recurring Expenses</string>
+    <string name="expense_breakdown">Expense Summary</string>
+    <string name="recent_transactions">Recent Transactions</string>
+    <string name="see_all">View All</string>
+    <string name="sync_online">Online • Synced Locally</string>
+    <string name="sync_offline">Offline • Local Mode</string>
+    <string name="quick_actions_title">Quick Actions</string>
+
+    <!-- Add/Edit Transaction -->
+    <string name="title_add_transaction">Add Transaction</string>
+    <string name="title_edit_transaction">Edit Transaction</string>
+    <string name="label_title">Title</string>
+    <string name="label_amount">Amount</string>
+    <string name="label_category">Category</string>
+    <string name="label_type">Transaction Type</string>
+    <string name="type_income">Income</string>
+    <string name="type_expense">Expense</string>
+    <string name="label_needs_wants">Spending Classification</string>
+    <string name="label_need">Need (Essential)</string>
+    <string name="label_want">Want (Non-Essential)</string>
+    <string name="label_date_time">Date &amp; Time</string>
+    <string name="label_description">Description (Optional)</string>
+    <string name="btn_save_transaction">Save Transaction</string>
+    <string name="btn_delete_transaction">Delete Transaction</string>
+
+    <!-- Budgets -->
+    <string name="title_budget_management">Budget Management</string>
+    <string name="overall_monthly_budget">Overall Monthly Budget</string>
+    <string name="category_budgets">Category Budgets</string>
+    <string name="set_budget">Set Limit</string>
+    <string name="manage_recurring">Manage Recurring Bills</string>
+
+    <!-- History -->
+    <string name="title_transaction_history">Transaction History</string>
+    <string name="search_transactions_hint">Search title or notes…</string>
+    <string name="filter_all">All</string>
+    <string name="filter_all_categories">All Categories</string>
+
+    <!-- Analytics -->
+    <string name="title_reports_analytics">Reports &amp; Analytics</string>
+    <string name="period_weekly">Weekly</string>
+    <string name="period_monthly">Monthly</string>
+    <string name="highest_spending_category">Top Expense Category</string>
+    <string name="total_savings">Net Savings</string>
+
+    <!-- Goals -->
+    <string name="title_savings_goals">Savings Goals</string>
+    <string name="new_goal">New Goal</string>
+    <string name="add_funds">Add Funds</string>
+
+    <!-- Recurring -->
+    <string name="title_recurring_expenses">Recurring Expenses</string>
+    <string name="add_recurring">Add Recurring Bill</string>
+
+    <!-- Profile & Settings -->
+    <string name="title_profile_settings">Profile &amp; Settings</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="currency">Currency</string>
+    <string name="appearance">Appearance</string>
+    <string name="budget_notifications">Smart Budget Alerts</string>
+    <string name="export_csv">Export Financial Report (CSV)</string>
+    <string name="share_csv">Share Financial Report</string>
+    <string name="backup_json">Backup All Data (JSON)</string>
+    <string name="restore_json">Restore From Backup (JSON)</string>
+    <string name="logout">Log Out</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_budget_name">Budget &amp; Spending Alerts</string>
+    <string name="notif_channel_budget_desc">Alerts when spending approaches or exceeds your budget limits</string>
+    <string name="notif_channel_goals_name">Savings Goals</string>
+    <string name="notif_channel_goals_desc">Celebrations when you achieve a savings target</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_app_logo">BudgetWise logo</string>
+    <string name="cd_notifications_button">Open alerts and notifications</string>
+    <string name="cd_profile_button">Open profile and settings</string>
+    <string name="cd_toggle_balance">Show or hide balance</string>
+    <string name="cd_prev_month">Previous month</string>
+    <string name="cd_next_month">Next month</string>
+    <string name="cd_category_icon">Category icon</string>
+    <string name="cd_back">Navigate back</string>
+</resources>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.BudgetWise" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/bw_primary</item>
+        <item name="colorOnPrimary">@color/bw_text_on_primary</item>
+        <item name="colorSecondary">@color/bw_secondary</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/bw_secondary_container</item>
+        <item name="colorSurface">@color/bw_surface</item>
+        <item name="colorOnSurface">@color/bw_text_primary</item>
+        <item name="colorSurfaceVariant">@color/bw_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/bw_text_secondary</item>
+        <item name="android:colorBackground">@color/bw_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="Theme.BudgetWise.Splash" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/auth_primary_green</item>
+        <item name="colorSecondary">@color/auth_accent_green</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

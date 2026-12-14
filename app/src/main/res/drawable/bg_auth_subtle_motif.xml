@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="240dp"
+    android:viewportWidth="360"
+    android:viewportHeight="240">
+    <!-- Subtle concentric financial radar arcs -->
+    <path
+        android:pathData="M180,20 A140,140 0 1,1 179.9,20"
+        android:strokeColor="#0D20C997"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M180,55 A105,105 0 1,1 179.9,55"
+        android:strokeColor="#0A36D6A0"
+        android:strokeWidth="1" />
+    <!-- Subtle upward financial trend line -->
+    <path
+        android:pathData="M0,195 L68,162 L122,175 L186,120 L248,136 L310,78 L360,52"
+        android:strokeColor="#1220C997"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

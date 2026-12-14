@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- BudgetWise Core Brand Palette -->
+    <color name="bw_primary">#172B4D</color>
+    <color name="bw_primary_dark">#0F1D36</color>
+    <color name="bw_primary_light">#243E6B</color>
+    <color name="bw_secondary">#20C997</color>
+    <color name="bw_secondary_container">#E6F9F3</color>
+
+    <!-- Surfaces & Backgrounds -->
+    <color name="bw_background">#F5F7FA</color>
+    <color name="bw_surface">#FFFFFF</color>
+    <color name="bw_surface_variant">#EEF2F6</color>
+    <color name="bw_outline">#DCE3EC</color>
+
+    <!-- Semantic Financial Colors -->
+    <color name="bw_income">#16A34A</color>
+    <color name="bw_income_bg">#DCFCE7</color>
+    <color name="bw_expense">#EF4444</color>
+    <color name="bw_expense_bg">#FEE2E2</color>
+    <color name="bw_warning">#F59E0B</color>
+    <color name="bw_warning_bg">#FEF3C7</color>
+
+    <!-- Typography Colors -->
+    <color name="bw_text_primary">#263238</color>
+    <color name="bw_text_secondary">#607080</color>
+    <color name="bw_text_on_primary">#FFFFFF</color>
+    <color name="bw_text_on_primary_muted">#CBD5E1</color>
+
+    <!-- Needs vs Wants -->
+    <color name="bw_needs">#0284C7</color>
+    <color name="bw_needs_bg">#E0F2FE</color>
+    <color name="bw_wants">#9333EA</color>
+    <color name="bw_wants_bg">#F3E8FF</color>
+
+    <!-- Fintech Dark Emerald Auth & Splash Palette (Exact User Specification) -->
+    <color name="auth_background">#101820</color>
+    <color name="auth_card_background">#192A32</color>
+    <color name="auth_secondary_surface">#213B43</color>
+    <color name="auth_primary_green">#20C997</color>
+    <color name="auth_accent_green">#36D6A0</color>
+    <color name="auth_text_primary">#F5F7FA</color>
+    <color name="auth_text_secondary">#A8B7BD</color>
+    <color name="auth_error">#FF6B6B</color>
+    <color name="auth_border">#2B4752</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

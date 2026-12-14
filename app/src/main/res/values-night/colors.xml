@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Mode BudgetWise Palette aligned with Dark Emerald Fintech Aesthetic -->
+    <color name="bw_primary">#192A32</color>
+    <color name="bw_primary_dark">#101820</color>
+    <color name="bw_primary_light">#213B43</color>
+    <color name="bw_secondary">#20C997</color>
+    <color name="bw_secondary_container">#143831</color>
+
+    <color name="bw_background">#101820</color>
+    <color name="bw_surface">#192A32</color>
+    <color name="bw_surface_variant">#213B43</color>
+    <color name="bw_outline">#2B4752</color>
+
+    <color name="bw_income">#36D6A0</color>
+    <color name="bw_income_bg">#12382B</color>
+    <color name="bw_expense">#FF6B6B</color>
+    <color name="bw_expense_bg">#3D1D22</color>
+    <color name="bw_warning">#FBBF24</color>
+    <color name="bw_warning_bg">#3D2D0F</color>
+
+    <color name="bw_text_primary">#F5F7FA</color>
+    <color name="bw_text_secondary">#A8B7BD</color>
+    <color name="bw_text_on_primary">#F5F7FA</color>
+    <color name="bw_text_on_primary_muted">#A8B7BD</color>
+
+    <color name="bw_needs">#38BDF8</color>
+    <color name="bw_needs_bg">#103147</color>
+    <color name="bw_wants">#C084FC</color>
+    <color name="bw_wants_bg">#2E1B47</color>
+</resources>

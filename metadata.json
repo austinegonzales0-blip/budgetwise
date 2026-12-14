@@ -1,0 +1,6 @@
+{
+  "name": "BudgetWise",
+  "description": "Personal budget tracker to manage daily expenses, monitor income, set category budgets, track savings goals, and build financial health offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
